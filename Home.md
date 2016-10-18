@@ -1,0 +1,2 @@
+Welcome to the millionbug.github.io wiki!
+ENGINE作为我的个人项目，是一个基于h5的canvas制作游戏的引擎。其中baseball是我完全依赖引擎制作的一款游戏，后面我还会退出很多依赖于引擎制作的游戏。baseball中的block，ball，stick都是基于引擎中sprite类继承来的。同时这个引擎时我用typescript实现的曾经javascript制作的，其中更多的理解了面向对象的开发。当然现在可能理解的很浅，以后会深入学习的！谢谢！
